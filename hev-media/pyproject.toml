@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hev-media"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy>=1.14", "opencv-python-headless"]
+
+[project.scripts]
+hev-media = "hev_media.cli:main"
+
+[tool.setuptools.package-data]
+hev_media = ["map.cpp"]
